@@ -3,7 +3,7 @@
   <p>
     <code>Born 2004-06-12</code>
     <code>Agent Engineer</code>
-    <code>SYSU 人工智能</code>
+    <code>SYSU</code>
   </p>
 </div>
 
